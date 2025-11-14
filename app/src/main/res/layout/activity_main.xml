@@ -8,8 +8,6 @@
     tools:context=".MainActivity">
 
     <LinearLayout
-        xmlns:android="http://schemas.android.com/apk/res/android"
-        xmlns:tools="http://schemas.android.com/tools"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:orientation="vertical"
@@ -33,36 +31,38 @@
             <LinearLayout
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
+                android:layout_marginStart="64dp"
                 android:layout_toEndOf="@id/imageView"
-                android:layout_marginStart="24dp"
-                android:layout_centerVertical="true">
+                android:orientation="vertical">
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:drawableStart="@drawable/rgbutton" android:drawablePadding="8dp"
-                    android:textSize="18sp"
+                    android:drawableStart="@drawable/rgbutton"
+                    android:drawablePadding="8dp"
+                    android:gravity="center_vertical"
                     android:text="Регистрация"
-                    android:gravity="center_vertical"/>
+                    android:textSize="18sp" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:drawableStart="@drawable/helpbutton" android:drawablePadding="8dp"
-                    android:textSize="18sp"
+                    android:layout_marginTop="12dp"
+                    android:drawableStart="@drawable/helpbutton"
+                    android:drawablePadding="8dp"
+                    android:gravity="center_vertical"
                     android:text="Помощь"
-                    android:layout_marginTop="12dp"
-                    android:gravity="center_vertical"/>
+                    android:textSize="18sp" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:drawableStart="@drawable/profilebutton" android:drawablePadding="8dp"
-                    android:textSize="18sp"
-                    android:text="Вход"
                     android:layout_marginTop="12dp"
-                    android:gravity="center_vertical"/>
+                    android:drawableStart="@drawable/profilebutton"
+                    android:drawablePadding="8dp"
+                    android:gravity="center_vertical"
+                    android:text="Вход"
+                    android:textSize="18sp" />
             </LinearLayout>
 
         </RelativeLayout>
@@ -97,14 +97,17 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
+            android:backgroundTint="@color/Main"
+            android:textColor="@color/Secondary"
             android:text="Зарегистрироваться"
-            android:enabled="false" />
+             />
 
         <CheckBox
             android:id="@+id/checkBoxAgree"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
+            app:buttonTint="@color/checkbox_tint_color"
             android:text="Согласен(-а) с условиями использования и политикой конфиденциальности"
             android:textSize="14sp"/>
 
