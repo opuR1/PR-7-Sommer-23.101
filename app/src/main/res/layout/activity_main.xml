@@ -27,7 +27,7 @@
                 android:layout_height="175dp"
                 android:layout_alignParentStart="true"
                 android:scaleType="centerCrop"
-                android:src="@drawable/BackgroundRegister"
+                android:src="@drawable/bgphoto"
                 android:contentDescription="@string/app_name" />
 
             <LinearLayout
@@ -41,7 +41,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:drawableStart="@drawable/RegisterButton" android:drawablePadding="8dp"
+                    android:drawableStart="@drawable/rgbutton" android:drawablePadding="8dp"
                     android:textSize="18sp"
                     android:text="Регистрация"
                     android:gravity="center_vertical"/>
@@ -49,7 +49,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:drawableStart="@drawable/helpButton" android:drawablePadding="8dp"
+                    android:drawableStart="@drawable/helpbutton" android:drawablePadding="8dp"
                     android:textSize="18sp"
                     android:text="Помощь"
                     android:layout_marginTop="12dp"
@@ -58,7 +58,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:drawableStart="@drawable/ProfileButton" android:drawablePadding="8dp"
+                    android:drawableStart="@drawable/profilebutton" android:drawablePadding="8dp"
                     android:textSize="18sp"
                     android:text="Вход"
                     android:layout_marginTop="12dp"
